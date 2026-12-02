@@ -6,6 +6,7 @@ Homebrew tap for apps by Textment.
 
 | Cask | Description | Requirements | Links |
 |------|-------------|--------------|-------|
+| `macpack` | Back up and restore configuration files and dotfiles | macOS 11+ on Apple Silicon (arm64) | [Website](https://macpack.textment.com/) · [Releases](https://github.com/textment/macpack/releases) |
 | `vimong` | Document viewer driven by Vim keybindings | macOS on Apple Silicon (arm64) | [Website](https://vimong.app/) · [Releases](https://github.com/textment/vimong/releases) |
 
 ## Install
