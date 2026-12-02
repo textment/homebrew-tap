@@ -1,23 +1,29 @@
-# Vimong Homebrew Tap
+# Textment Homebrew Tap
 
-Homebrew tap for [Vimong](https://vimong.app/), a document viewer driven by Vim keybindings.
+Homebrew tap for apps by Textment.
+
+## Apps
+
+| Cask | Description | Requirements | Links |
+|------|-------------|--------------|-------|
+| `vimong` | Document viewer driven by Vim keybindings | macOS on Apple Silicon (arm64) | [Website](https://vimong.app/) · [Releases](https://github.com/textment/vimong/releases) |
 
 ## Install
 
 ```sh
-brew tap vimong-app/tap
-brew trust vimong-app/tap
-brew install -y --cask vimong
+brew tap textment/tap
+brew trust textment/tap
+brew install -y --cask <cask>
 ```
 
 Homebrew refuses to load casks from third-party taps until you trust them.
-To trust only this cask instead of the whole tap, use `brew trust --cask vimong-app/tap/vimong`.
+`brew trust textment/tap` trusts every cask in this tap. To trust only one cask, use `brew trust --cask textment/tap/<cask>` instead.
 
 ## Update
 
 ```sh
 brew update
-brew upgrade -y --cask vimong
+brew upgrade -y --cask <cask>
 ```
 
 `-y` skips Homebrew's confirmation prompt (Homebrew 6.0+; drop it on older versions).
@@ -25,20 +31,13 @@ brew upgrade -y --cask vimong
 ## Uninstall
 
 ```sh
-brew uninstall --cask vimong
+brew uninstall --cask <cask>
 ```
 
 To also remove app data (settings, caches, saved state):
 
 ```sh
-brew uninstall --zap --cask vimong
+brew uninstall --zap --cask <cask>
 ```
 
-## Requirements
-
-- macOS on Apple Silicon (arm64)
-
-## Links
-
-- Website: https://vimong.app/
-- Releases: https://github.com/vimong-app/vimong/releases
+Replace `<cask>` with a name from the table above, e.g. `vimong`.
