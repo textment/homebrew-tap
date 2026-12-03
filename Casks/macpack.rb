@@ -1,6 +1,6 @@
 cask "macpack" do
-  version "1.2.0"
-  sha256 "6d2db50aaef33f2c4efe94410fc869fe1d8aee879755bf9ce816ea765b26d1c5"
+  version "1.3.0"
+  sha256 "887ef8ade30e2289d235e837fc0ed67c3a1dab9be8f840784e842392f70269bf"
 
   url "https://github.com/textment/macpack/releases/download/v#{version}/MacPack-#{version}.dmg"
   name "MacPack"
